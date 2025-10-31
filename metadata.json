@@ -1,0 +1,5 @@
+{
+  "name": "Supplier Ledger Pro",
+  "description": "A comprehensive supplier management and credit/debit tracking application with advanced analytics, data export, and a recycle bin system, all powered by Firebase for real-time, secure data synchronization.",
+  "requestFramePermissions": []
+}
